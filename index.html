@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudSphere IT Solutions</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  --navy:#071a36;
+  --blue:#087fce;
+  --cyan:#12c7e8;
+  --ink:#102344;
+  --muted:#63718a;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
+}
+
+body {
+  font-family:'DM Sans',Arial,sans-serif;
+  background:#f5f8fd;
+  color:var(--ink);
+  line-height:1.6;
+}
+
+header {
+  background:var(--navy);
+  padding:15px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.brand {
+  color:white;
+  font-size:21px;
+  font-weight:800;
+  text-decoration:none;
+}
+
+.brand span {
+  color:var(--cyan);
+}
+
+nav {
+  display:flex;
+  gap:25px;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:700;
+}
+
+nav a:hover {
+  color:var(--cyan);
+}
+
+.menu-btn {
+  display:none;
+  background:transparent;
+  border:1px solid white;
+  color:white;
+  padding:7px 12px;
+  font-size:21px;
+  border-radius:7px;
+}
+
+.hero {
+  min-height:510px;
+  background:radial-gradient(ellipse at 78% 50%,#07569b,#0a3266 38%,#071a36 78%);
+  color:white;
+  padding:70px 7%;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:25px;
+}
+
+.eyebrow {
+  color:#06bddd;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:13px;
+}
+
+.hero h1 {
+  font-size:clamp(36px,5vw,60px);
+  line-height:1.15;
+}
+
+.hero h1 span {
+  color:var(--cyan);
+}
+
+.hero p {
+  margin:20px 0;
+  color:#d0def1;
+}
+
+.btn {
+  display:inline-block;
+  padding:13px 22px;
+  background:linear-gradient(100deg,#12cbe5,#078cda);
+  color:#062447;
+  text-decoration:none;
+  font-weight:800;
+  border:0;
+  border-radius:8px;
+  cursor:pointer;
+  margin:5px 5px 5px 0;
+}
+
+.btn:hover {
+  opacity:.85;
+}
+
+.btn-outline {
+  background:transparent;
+  border:1px solid white;
+  color:white;
+}
+
+.hero-art {
+  text-align:center;
+  font-size:140px;
+  color:#d7f7ff;
+  text-shadow:0 0 30px #12c7e8;
+}
+
+.section {
+  padding:70px 7%;
+  max-width:1400px;
+  margin:auto;
+}
+
+.heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.heading h2 {
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.heading p {
+  color:var(--muted);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.card {
+  background:white;
+  border:1px solid #e5ebf4;
+  border-radius:15px;
+  padding:27px;
+  box-shadow:0 10px 30px #142c4b0a;
+  transition:.25s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 15px 30px #142c4b18;
+}
+
+.icon {
+  width:50px;
+  height:50px;
+  border-radius:12px;
+  background:#e2f5ff;
+  color:#0785ce;
+  display:grid;
+  place-items:center;
+  font-size:25px;
+  margin-bottom:15px;
+}
+
+.card h3 {
+  margin-bottom:10px;
+}
+
+.card p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.page-banner {
+  text-align:center;
+  padding:70px 6%;
+  background:radial-gradient(ellipse at 50% 0%,#15558c,#0b2c59 60%,#071a36);
+  color:white;
+}
+
+.page-banner h2 {
+  font-size:42px;
+}
+
+.page-banner p {
+  color:#c4d8ed;
+}
+
+.about-layout,
+.contact-layout {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.about-layout p,
+.contact-layout p {
+  color:var(--muted);
+  margin:12px 0;
+}
+
+.mission {
+  background:white;
+  padding:28px;
+  border-radius:15px;
+}
+
+.mission-item {
+  padding:15px 0;
+  border-bottom:1px solid #eee;
+}
+
+.soft {
+  background:#edf3fa;
+  max-width:none;
+}
+
+.project-art {
+  height:150px;
+  display:grid;
+  place-items:center;
+  font-size:55px;
+  color:white;
+  border-radius:10px;
+  margin-bottom:20px;
+}
+
+.weather {
+  background:linear-gradient(135deg,#075da2,#24b7d9);
+}
+
+.shop {
+  background:linear-gradient(135deg,#5538b9,#a26ae5);
+}
+
+.business {
+  background:linear-gradient(135deg,#087d75,#20c99c);
+}
+
+.tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:15px;
+}
+
+.tags span {
+  background:#edf4fa;
+  padding:5px 9px;
+  border-radius:20px;
+  font-size:10px;
+}
+
+.contact-layout {
+  align-items:start;
+}
+
+form {
+  background:white;
+  padding:28px;
+  border-radius:15px;
+  border:1px solid #e5ebf4;
+}
+
+form h3 {
+  font-size:23px;
+  margin-bottom:15px;
+}
+
+label {
+  display:block;
+  font-weight:700;
+  margin:12px 0 5px;
+}
+
+input,textarea {
+  width:100%;
+  padding:12px;
+  border:1px solid #dce4ee;
+  border-radius:8px;
+  font:14px 'DM Sans',sans-serif;
+}
+
+textarea {
+  resize:vertical;
+}
+
+#feedback {
+  margin-top:12px;
+  font-size:13px;
+  font-weight:700;
+}
+
+.cta {
+  margin:0 5% 50px;
+  padding:35px;
+  background:#0a2e61;
+  color:white;
+  border-radius:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+footer {
+  background:#06152d;
+  color:#b5c7df;
+  padding:25px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+@media(max-width:800px) {
+  .hero {
+    grid-template-columns:1fr;
+  }
+
+  .grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:620px) {
+  header {
+    flex-wrap:wrap;
+  }
+
+  .menu-btn {
+    display:block;
+  }
+
+  nav {
+    display:none;
+    flex-direction:column;
+    width:100%;
+    gap:0;
+  }
+
+  nav.show {
+    display:flex;
+  }
+
+  nav a {
+    padding:12px 0;
+    border-top:1px solid #29415e;
+  }
+
+  .hero {
+    padding:50px 6%;
+  }
+
+  .hero-art {
+    font-size:100px;
+  }
+
+  .grid {
+    grid-template-columns:1fr;
+  }
+
+  .about-layout,
+  .contact-layout {
+    grid-template-columns:1fr;
+  }
+
+  .section {
+    padding:50px 6%;
+  }
+
+  .page-banner h2 {
+    font-size:32px;
+  }
+
+  .cta,footer {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#home" class="brand">
+    Cloud<span>Sphere.</span>
+    <small style="display:block;font-size:9px;letter-spacing:3px">IT SOLUTIONS</small>
+  </a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME PAGE -->
+
+<section class="hero" id="home">
+  <div>
+    <p class="eyebrow">WELCOME TO CLOUDSPHERE</p>
+
+    <h1>
+      Innovative IT solutions for a
+      <span>smarter future.</span>
+    </h1>
+
+    <p>
+      We help businesses move forward with modern websites,
+      cloud technology and reliable digital solutions.
+    </p>
+
+    <a href="#services" class="btn">Explore Services →</a>
+    <a href="#contact" class="btn btn-outline">Talk to Us</a>
+  </div>
+
+  <div class="hero-art">☁</div>
+</section>
+
+<section class="section">
+  <div class="heading">
+    <p class="eyebrow">WHY CLOUDSPHERE</p>
+    <h2>Technology built around your goals</h2>
+    <p>Practical digital services to help your business grow.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">⌘</div>
+      <h3>Modern Technology</h3>
+      <p>We use modern tools to create useful digital products.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>Creative Solutions</h3>
+      <p>We turn ideas into user-friendly digital experiences.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Customer Focus</h3>
+      <p>We value communication and customer satisfaction.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PAGE -->
+
+<section id="about">
+  <div class="page-banner">
+    <p class="eyebrow">GET TO KNOW US</p>
+    <h2>About CloudSphere</h2>
+    <p>Technology with purpose. Solutions with impact.</p>
+  </div>
+
+  <div class="section about-layout">
+    <div>
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>Your partner in the digital world</h2>
+
+      <p>
+        CloudSphere IT Solutions is a sample IT company brand
+        created for this web development project.
+        We provide modern digital solutions for businesses.
+      </p>
+
+      <p>
+        We believe good technology should be useful,
+        accessible and built around real needs.
+      </p>
+    </div>
+
+    <div class="mission">
+      <div class="mission-item">
+        <h3>◎ Our Mission</h3>
+        <p>To present reliable, creative and user-focused digital solutions.</p>
+      </div>
+
+      <div class="mission-item">
+        <h3>✦ Our Vision</h3>
+        <p>To make digital transformation simpler for businesses.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section soft">
+    <div class="heading">
+      <p class="eyebrow">OUR VALUES</p>
+      <h2>What guides our work</h2>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Innovation</h3>
+        <p>Exploring thoughtful ideas and modern approaches.</p>
+      </div>
+
+      <div class="card">
+        <h3>Quality</h3>
+        <p>Paying attention to details and usability.</p>
+      </div>
+
+      <div class="card">
+        <h3>Collaboration</h3>
+        <p>Listening and working together.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PAGE -->
+
+<section id="services">
+  <div class="page-banner">
+    <p class="eyebrow">OUR EXPERTISE</p>
+    <h2>Our Services</h2>
+    <p>Digital capabilities for today's business challenges.</p>
+  </div>
+
+  <div class="section">
+    <div class="grid">
+
+      <div class="card">
+        <div class="icon">⌘</div>
+        <h3>Web Development</h3>
+        <p>Modern, responsive websites for all devices.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">☁</div>
+        <h3>Cloud Solutions</h3>
+        <p>Flexible cloud-based digital solutions.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">✧</div>
+        <h3>UI/UX Design</h3>
+        <p>Attractive interfaces focused on user experience.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">▣</div>
+        <h3>App Development</h3>
+        <p>Mobile-first application experiences.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⌁</div>
+        <h3>IT Consulting</h3>
+        <p>Technology guidance for digital improvements.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">◈</div>
+        <h3>Digital Solutions</h3>
+        <p>Connected tools for business requirements.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS PAGE -->
+
+<section id="projects">
+  <div class="page-banner">
+    <p class="eyebrow">OUR WORK</p>
+    <h2>Our Projects</h2>
+    <p>A showcase of sample projects and concepts.</p>
+  </div>
+
+  <div class="section">
+    <div class="grid">
+
+      <div class="card">
+        <div class="project-art weather">☀</div>
+        <h3>Weather Dashboard</h3>
+        <p>A sample weather interface showing current conditions.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="project-art shop">▣</div>
+        <h3>Online Storefront</h3>
+        <p>A sample shopping website with product cards.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="project-art business">◈</div>
+        <h3>Business Website</h3>
+        <p>A responsive company website with multiple sections.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="font-size:12px;color:#63718a;margin-top:20px">
+      Note: These are sample project concepts for this internship assignment.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT PAGE -->
+
+<section id="contact">
+  <div class="page-banner">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+    <p>Have a question or an idea? Send us a message.</p>
+  </div>
+
+  <div class="section contact-layout">
+
+    <div>
+      <p class="eyebrow">CONTACT CLOUDSPHERE</p>
+      <h2>We'd love to hear from you.</h2>
+
+      <p>Share your project ideas with us.</p>
+
+      <h3>✉ Email</h3>
+      <p id="companyEmail">pugazhppk@gmail.com</p>
+
+      <h3>⌖ Location</h3>
+      <p id="companyLocation">Chennai,tamil Nadu,India</p>
+    </div>
+
+    <form id="contactForm">
+      <h3>Send a Message</h3>
+
+      <label for="name">Your Name</label>
+      <input id="name" type="text" placeholder="Enter your name " required>
+
+      <label for="email">Email Address</label>
+      <input id="email" type="email" placeholder="Enter your email@gmail.com" required>
+
+      <label for="subject">Subject</label>
+      <input id="subject" type="text" placeholder="Enter subject" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+      <button class="btn" type="submit">Send Message →</button>
+
+      <p id="feedback"></p>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3>CloudSphere IT Solutions</h3>
+  <p>© 2026 CloudSphere IT Solutions. All rights reserved.</p>
+</footer>
+
+<script>
+// ======================================
+// COMPANY DETAILS - CHANGE THESE LINES
+// ======================================
+
+const COMPANY_NAME = "CloudSphere IT Solutions";
+const COMPANY_EMAIL = "pugazhppk@gmail.com";
+const COMPANY_LOCATION = "chennai, tamilnadu,India";
+
+// Email and location display
+document.getElementById("companyEmail").textContent = COMPANY_EMAIL;
+document.getElementById("companyLocation").textContent = COMPANY_LOCATION;
+document.title = COMPANY_NAME;
+
+// ======================================
+// MOBILE MENU
+// ======================================
+
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
+
+menuBtn.addEventListener("click", function() {
+  navigation.classList.toggle("show");
+
+  menuBtn.textContent =
+    navigation.classList.contains("show") ? "✕" : "☰";
+});
+
+// Close menu after clicking a navigation link
+navigation.querySelectorAll("a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navigation.classList.remove("show");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// ======================================
+// CONTACT FORM VALIDATION
+// ======================================
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const feedback = document.getElementById("feedback");
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (!name || !email || !subject || !message) {
+    feedback.style.color = "red";
+    feedback.textContent = "Please fill in all fields.";
+    return;
+  }
+
+  if (!emailPattern.test(email)) {
+    feedback.style.color = "red";
+    feedback.textContent = "Please enter a valid email address.";
+    return;
+  }
+
+  feedback.style.color = "green";
+
+  feedback.textContent =
+    "Thank you " + name +
+    "! Your form was validated successfully. Demo only - message not sent.";
+
+  form.reset();
+});
+</script>
+
+</body>
+</html>
