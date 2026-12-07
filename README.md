@@ -1,85 +1,110 @@
-# 💼 Business & IT Solutions Website
+☁️ CloudSphere IT Solutions
 
-A modern, responsive, and professional business website designed for IT companies and technology-driven businesses.
+HTML5  |  CSS3  |  JavaScript  |  Responsive Business Website
 
-## 🚀 About the Project
+A responsive multi-section IT company website concept for CloudSphere IT Solutions. The site introduces the brand, presents its digital services and sample projects, and provides a contact form interface.
 
-This project is a modern business website developed to showcase IT services, company information, solutions, and digital capabilities.
+🌐 Live Demo: https://pugazh-ppk.github.io/business-company-IT/
 
-The website focuses on a clean user interface, professional branding, smooth navigation, and responsive design to deliver an engaging experience across devices.
+📸 Project Preview
 
-## ✨ Features
 
-- 🏢 Professional company landing page
-- 💻 IT services showcase
-- 🚀 Modern hero section
-- 📊 Business solutions section
-- 👥 About Us section
-- 💼 Projects and portfolio showcase
-- 📞 Contact section
-- 📱 Fully responsive design
-- 🎨 Modern UI/UX
-- ⚡ Smooth animations and interactions
 
-## 🛠️ Technologies Used
+CloudSphere IT Solutions website preview.
 
-- HTML5
-- CSS3
-- JavaScript
+✨ Features
 
-## 📂 Project Structure
+Responsive navigation with Home, About, Services, Projects and Contact links.
 
-```text
-Business-IT-Website/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── assets/
-    ├── images/
-    ├── icons/
-    └── fonts/
-```
+Hero section with the main message and Explore Services / Talk to Us calls to action.
 
-## ⚙️ Getting Started
+About section with company introduction, mission, vision and values.
 
-### 1. Clone the Repository
+Services section covering Web Development, Cloud Solutions, UI/UX Design, App Development, IT Consulting and Digital Solutions.
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+Projects section showing sample Weather Dashboard, Online Storefront and Business Website concepts.
 
-### 2. Navigate to the Project
+Contact section displaying company email and location details.
 
-```bash
-cd Business-IT-Website
-```
+Mobile navigation menu that opens and closes on smaller screens.
 
-### 3. Run the Website
+Contact form validation for required fields and email format.
 
-Open `index.html` in your browser or use VS Code Live Server.
+Smooth scrolling, responsive card layouts and hover effects.
 
-## 🎯 Project Objective
+Consistent navy, blue and cyan visual theme.
 
-The objective of this project is to build a professional digital presence for an IT business while developing practical skills in web development, UI/UX design, responsive layouts, and interactive web technologies.
+🛠️ Technologies Used
 
-## 🌐 Live Demo
+Technology
 
-Add your deployed website URL here.
+Purpose
 
-## 👨‍💻 Developer
+HTML5
 
-**PUGAZHENTHI R**
+Website structure and content
 
-Electronics and Communication Engineering Student
+CSS3
 
-Aspiring Software Developer
+Layout, visual styling, animations/hover effects and responsive design
 
-## 📄 License
+JavaScript
 
-This project is created for educational and portfolio purposes.
+Mobile menu, dynamic company details and contact form validation
 
----
+Google Fonts
 
-⭐ If you like this project, consider giving it a star!
+DM Sans and Manrope typography
+
+📂 Project Structure
+
+business-company-IT/
+└── index.html
+
+The supplied source code contains the HTML, CSS and JavaScript in one HTML file. If your repository has additional assets or files, include them in this structure.
+
+🚀 Getting Started
+
+Prerequisites
+
+A modern web browser and a code editor such as Visual Studio Code.
+
+Run Locally
+
+Clone the repository: git clone https://github.com/pugazh-ppk/business-company-IT.git
+
+Open the project folder: cd business-company-IT
+
+Open index.html in your browser, or use the Live Server extension in Visual Studio Code.
+
+⚙️ Customization
+
+Company name, email and location are configured near the beginning of the JavaScript section using COMPANY_NAME, COMPANY_EMAIL and COMPANY_LOCATION. Update these constants to change the displayed business details.
+
+📩 Contact Form Note
+
+The current contact form performs client-side validation and displays a success-style demo message. It does not send or store messages. A backend service or form-handling integration is required to receive real enquiries.
+
+🔮 Future Enhancements
+
+Connect the contact form to a backend or trusted form service.
+
+Add dedicated project detail pages and real project screenshots.
+
+Add service detail pages and stronger calls to action.
+
+Add accessibility improvements and test across more browsers and screen sizes.
+
+Add SEO metadata and social sharing preview information.
+
+👨‍💻 Developer
+
+PUGAZHENTHI R
+
+Electronics and Communication Engineering Student | Aspiring Software Developer
+
+GitHub: https://github.com/pugazh-ppk
+
+Repository: https://github.com/pugazh-ppk/business-company-IT
+
+Live Website: https://pugazh-ppk.github.io/business-company-IT/
