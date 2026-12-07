@@ -8,6 +8,7 @@ A responsive multi-section IT company website concept for CloudSphere IT Solutio
 
 📸 Project Preview
 
+(screenshots/cloudsphere-preview.png)
 
 
 CloudSphere IT Solutions website preview.
