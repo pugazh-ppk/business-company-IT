@@ -10,11 +10,12 @@
 
 \<p align="center">   🌐 \*\*[Live Demo]\([https://pugazh-ppk.github.io/business-company-IT/)\*\*](https://pugazh-ppk.github.io/business-company-IT/\)**) •   📂 \*\*[GitHub Repository]\([https://github.com/pugazh-ppk/business-company-IT)\*\*](https://github.com/pugazh-ppk/business-company-IT\)**) \</p>
 
+
 ---
 
 ## 📸 Project Preview
 
-https://drive.google.com/file/d/1Xn31rmQU6ACHHde9P2bWtX7zucOvM4Te/view?usp=drive_link
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d5c102fa-caa2-4aaa-a53b-0d4ff2acb4ca" />
 
 ---
 
